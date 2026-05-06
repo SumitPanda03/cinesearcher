@@ -1,0 +1,108 @@
+{
+  "title": "CineSearcher",
+  "pageTitle": "{{title}} | CineSearcher",
+  "error": {
+    "networkError": "Network Error",
+    "noInternetConnection": "Please check your internet connection and try again",
+    "somethingWentWrong": "Something went wrong!"
+  },
+  "navigation": {
+    "home": "Home",
+    "favourites": "Favourites"
+  },
+  "pageNotFoundTitle": {
+    "title": "Page not found"
+  },
+  "section": {
+    "title": "Home"
+  },
+  "pageNotFound": {
+    "title": "The page you're looking for can't be found",
+    "label": "Back to home"
+  },
+  "label": {
+    "clearAll": "Clear all"
+  },
+  "common": {
+    "loading": "Loading",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "close": "Close",
+    "viewHistory": "View history",
+    "noHistoryAvailable": "No history available.",
+    "noFavouritesAvailable": "No favourited movies available.",
+    "removeMovie": "Remove movie",
+    "rating": "Rating",
+    "confirmClearHistory": "Are you sure you want to clear all movies from history? This action cannot be undone.",
+    "clearHistory": {
+      "title": "Delete movies?"
+    },
+    "confirmDeleteMovie": {
+      "title": "Delete <strong>{{title}}</strong>?",
+      "description": "Are you sure you want to delete <strong>{{title}}</strong> from history? This action cannot be undone."
+    }
+  },
+  "websiteName": {
+    "cine": "Cine",
+    "searcher": "Searcher"
+  },
+  "favourites": {
+    "title": "Favourites",
+    "addToFavourites": "Add to favourite",
+    "removeFromFavourites": "Remove from favourite"
+  },
+  "modal": {
+    "labelsAndValues": "<strong>{{label}}:</strong> {{value}}",
+    "title": "<typography>{{title}}</typography>",
+    "altText": "Poster of {{title}}",
+    "genreHeader": "Genres",
+    "plotHeader": "<typography>{{plot}}</typography>",
+    "genre": "<strong>{{genre}}</strong>"
+  },
+  "movie": {
+    "search": {
+      "placeholder": "Search movies or series",
+      "noResults": "Enter any movie or series",
+      "error": "Error loading movies"
+    },
+    "details": {
+      "director": "Director",
+      "cast": "Cast",
+      "genre": "Genre",
+      "releaseDate": "Release date",
+      "runtime": "Runtime",
+      "language": "Language",
+      "boxOffice": "Box Office",
+      "plot": "Plot",
+      "notFound": "Movie not found",
+      "viewDetails": "View details"
+    },
+    "filter": {
+      "year": "Year",
+      "yearPlaceholder": "Enter year",
+      "type": "Type",
+      "allTypes": "All types",
+      "yearErrorMin": "Year must be at least 1900.",
+      "yearErrorMax": "Year cannot be greater than the current year.",
+      "error": "<strong>{{yearError}}</strong>"
+    },
+    "favourite": {
+      "title": "<typography>{{title}}</typography>"
+    },
+    "types": {
+      "movie": "Movie",
+      "series": "Series"
+    },
+    "history": {
+      "title": "<typography>{{title}}</typography>"
+    },
+    "card": {
+      "title": "<typography>{{title}}</typography>",
+      "subtitle": "<typography>{{type}} • {{year}}</typography>"
+    }
+  }
+}
